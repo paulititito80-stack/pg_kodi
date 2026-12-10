@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.program.pgwizard" name="[COLOR orangered]PG[/COLOR] [COLOR white]Wizard[/COLOR]" version="1.0.1" provider-name="Paulo Gomes">
+<addon id="plugin.program.pgwizard" name="[COLOR orangered]PG[/COLOR] [COLOR white]Wizard[/COLOR]" version="1.0.2" provider-name="Paulo Gomes">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="service.build.control" version="1.0.0"/>
     </requires>
     <extension point="xbmc.python.pluginsource" library="default.py">
         <provides>executable</provides>
@@ -10,7 +11,7 @@
     <extension point="xbmc.service" library="startup.py" start="startup"/>
     <extension point="xbmc.addon.metadata">
         <summary lang="pt">Wizard Oficial PG Kodi</summary>
-        <description lang="pt">Instalador de builds, manutenÃ§Ã£o rÃ¡pida e utilitÃ¡rios oficiais PG.</description>
+        <description lang="pt">Instalador de builds, manutenção rápida e utilitários oficiais PG.</description>
         <platform>all</platform>
         <assets>
             <icon>icon.png</icon>
@@ -30,6 +31,22 @@
     <extension point="xbmc.addon.metadata">
         <summary lang="pt">RepositÃ³rio Oficial PG Kodi</summary>
         <description lang="pt">RepositÃ³rio oficial para instalaÃ§Ã£o e atualizaÃ§Ã£o dos add-ons PG.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+
+<addon id="service.build.control" name="[COLOR orangered]PG[/COLOR] [COLOR white]Control[/COLOR]" version="1.0.0" provider-name="Paulo Gomes">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py" start="startup"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="pt">Controlo de Licenças PG Kodi</summary>
+        <description lang="pt">Serviço oficial de validação de dispositivos PG.</description>
         <platform>all</platform>
         <assets>
             <icon>icon.png</icon>
