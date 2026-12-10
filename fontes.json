@@ -1,0 +1,20 @@
+{
+  "fontes": [
+    {
+      "nome": "Canais Portugal (M3U)",
+      "tipo": "m3u",
+      "url": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u"
+    },
+    {
+      "nome": "Exemplo Pastebin",
+      "tipo": "pastebin",
+      "url": "https://pastebin.com/raw/CODIGO_AQUI"
+    },
+    {
+      "nome": "Exemplo Portal MAC",
+      "tipo": "mac",
+      "url": "http://servidor-exemplo:8080/c/",
+      "mac": "00:1A:79:00:00:00"
+    }
+  ]
+}
