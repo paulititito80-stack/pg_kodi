@@ -20,17 +20,19 @@
     </extension>
 </addon>
 
-<addon id="plugin.video.pgtv" name="[COLOR orangered]PG[/COLOR] [COLOR white]TV[/COLOR]" version="1.0.0" provider-name="Paulo Gomes">
+<addon id="plugin.video.pgtv" name="[COLOR orangered]PG[/COLOR] [COLOR white]TV[/COLOR]" version="1.0.1" provider-name="Paulo Gomes">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="service.build.control" version="1.0.0"/>
+        <import addon="inputstream.adaptive"/>
+        <import addon="script.module.inputstreamhelper" optional="true"/>
     </requires>
     <extension point="xbmc.python.pluginsource" library="default.py">
         <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
         <summary lang="pt">Leitor Oficial PG TV</summary>
-        <description lang="pt">Acesso a canais em direto por listas M3U, Pastebin e portais MAC.</description>
+        <description lang="pt">Acesso a canais em direto por listas M3U, Pastebin, Xtream Codes e portais MAC.</description>
         <platform>all</platform>
         <assets>
             <icon>icon.png</icon>
