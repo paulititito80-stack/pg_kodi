@@ -6,6 +6,13 @@
       "url": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u"
     },
     {
+      "nome": "Servidor Xtream Principal",
+      "tipo": "xtream",
+      "url": "http://servidor-exemplo:8080",
+      "user": "TEU_USER",
+      "pass": "TUA_PASS"
+    },
+    {
       "nome": "Exemplo Pastebin",
       "tipo": "pastebin",
       "url": "https://pastebin.com/raw/CODIGO_AQUI"
