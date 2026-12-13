@@ -1,4 +1,4 @@
 PG-ADMIN-01 | Paulo_Gomes | ATIVO
 PG-3FEB-E0F5 | Paulo_Gomes_PC | ATIVO
 PG-51741E | Paulo Gomes pc | ATIVO
-PG-C5BB-D48B | Paulo Gomes pc | ATIVO
+PG-C5BB-D48B | Paulo Gomes box-tv_cozinha | ATIVO
