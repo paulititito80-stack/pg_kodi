@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.program.pgwizard" name="[COLOR orangered]PG[/COLOR] [COLOR white]Wizard[/COLOR]" version="1.0.3" provider-name="Paulo Gomes">
+<addon id="plugin.program.pgwizard" name="[COLOR orangered]PG[/COLOR] [COLOR white]Wizard[/COLOR]" version="1.0.4" provider-name="Paulo Gomes">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="service.build.control" version="1.0.0"/>
